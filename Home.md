@@ -1,5 +1,5 @@
 # Welcome to the elasticsearch-entity-resolution wiki!
-[FAQ](FAQ)
+[FAQ](wiki/FAQ)
 
 [How to install](install)
 
