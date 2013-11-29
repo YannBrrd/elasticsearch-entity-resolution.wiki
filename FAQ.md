@@ -1,5 +1,3 @@
-# FAQ
-
 ### How do I train the algorithm ?
 This plugin has no training faculties for the moment. We're planning getting better integration with [Duke](http://code.google.com/p/duke) to have genetic algorithm working directly from Elasticsearch source.
 
