@@ -1,12 +1,12 @@
 # elasticsearch-entity-resolution wiki!
 [FAQ](wiki/FAQ)
 
-[How to install](install)
+[How to install](wiki/install)
 
-[Configuring the plugin](configure)
+[Configuring the plugin](wiki/configure)
 
-[Going to indus mode](indus)
+[Going to indus mode](wiki/indus)
 
-[Credits](credits)
+[Credits](wiki/credits)
 
-[What else ?](what_else)
+[What else ?](wiki/what_else)
