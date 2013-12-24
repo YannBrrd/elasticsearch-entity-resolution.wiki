@@ -1,0 +1,1 @@
+Thanks to [Lars Marius Garshol](http://twitter.com/larsga) for his [Duke](http://code.google.com/p/duke) project.
