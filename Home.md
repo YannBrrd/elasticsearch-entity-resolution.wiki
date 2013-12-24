@@ -1,4 +1,3 @@
-# elasticsearch-entity-resolution wiki!
 [FAQ](wiki/FAQ)
 
 [How to install](wiki/install)
