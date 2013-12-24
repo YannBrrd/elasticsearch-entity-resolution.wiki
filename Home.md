@@ -5,6 +5,8 @@
 
 [Configuring the plugin](wiki/configure)
 
+[Caveats](wiki/caveats)
+
 [Going to indus mode](wiki/indus)
 
 [Credits](wiki/credits)
