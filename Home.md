@@ -10,6 +10,8 @@
 
 [Run examples](wiki/Run-Examples)
 
+[Contact](wiki/contact)
+
 [Credits](wiki/credits)
 
 [What else ?](wiki/what_else)
