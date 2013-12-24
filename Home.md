@@ -8,6 +8,8 @@
 
 [Going to indus mode](wiki/indus)
 
+[Run examples](wiki/examples)
+
 [Credits](wiki/credits)
 
 [What else ?](wiki/what_else)
