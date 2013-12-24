@@ -110,7 +110,7 @@ Then you specify for each field parameters. Parameters consist in setting the ri
 ##### Tuning comparison
 
 To get a better approach, here are a few things you have to know : 
-1. A missing field is ignored (ie. it gets a 0.5 score, which does not affect final result
-1. You can balance each field weight in final result tunig high & low values
-1. A 0 low value for one field will automatically discard the current document
-1. A 1 high value for one field will set a probability of matching to 1 for the current document
+1. A missing field is ignored (ie. it gets a 0.5 score, which does not affect final result  
+1. You can balance each field weight in final result tunig high & low values  
+1. A 0 low value for one field will automatically discard the current document  
+1. A 1 high value for one field will set a probability of matching to 1 for the current document  
