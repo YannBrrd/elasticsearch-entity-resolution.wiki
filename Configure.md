@@ -1,6 +1,6 @@
 ### Parametrization
 
-The plugin uses [Duke's comparators](http://code.google.com/p/duke). To get a valuable result, one should read carefully duke's documentation and choose the right comparing configuration.
+The plugin uses [Duke's comparators](https://github.com/larsga/Duke/wiki/Comparator). To get a valuable result, one should read carefully duke's documentation and choose the right comparing configuration.
 
 To parametrize the plugin, you can test various configuration using JSON syntax.
 
