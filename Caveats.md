@@ -6,4 +6,4 @@ Refer to [Elasticsearch documentation](http://www.elasticsearch.org/guide/en/ela
 
 ### Performances issues
 
-As you can guess, rescoring the whole bunch of documents an be very long and not very high-performing. My advice is to reduce the number of docs to rescore, by using the right query. The ```match all``` query used in examples is just... an example. 
+As you can guess, rescoring the whole bunch of documents can be very long and not very high-performing. My advice is to reduce the number of docs to rescore, by using the right query. The ```match all``` query used in examples is just... an example. 
