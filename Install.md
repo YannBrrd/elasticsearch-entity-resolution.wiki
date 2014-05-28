@@ -2,6 +2,8 @@
 
 Download at [Bintray](https://bintray.com/yann-barraud/elasticsearch-entity-resolution/elasticsearch-entity-resolution/view)
 
+[ ![Download](https://api.bintray.com/packages/yann-barraud/elasticsearch-entity-resolution/elasticsearch-entity-resolution/images/download.png) ](https://bintray.com/yann-barraud/elasticsearch-entity-resolution/elasticsearch-entity-resolution/_latestVersion)
+
 | Elasticsearch<br/> version| Plugin version |
 |:-------------------------:|:--------------:|
 | 0.90.3                    |  [0.90.3.0](http://dl.bintray.com/yann-barraud/elasticsearch-entity-resolution/org/yaba/elasticsearch-entity-resolution-plugin/0.90.3.0/) |
