@@ -15,6 +15,9 @@
 | 1.3.2                     | [1.3.2.0](http://dl.bintray.com/yann-barraud/elasticsearch-entity-resolution/org/yaba/elasticsearch-entity-resolution-plugin/1.3.2.0/)   
 | 1.3.4                     | [1.3.4.0](http://dl.bintray.com/yann-barraud/elasticsearch-entity-resolution/org/yaba/elasticsearch-entity-resolution-plugin/1.3.4.0/)
 | 1.4.0                     | [1.4.0.0](http://dl.bintray.com/yann-barraud/elasticsearch-entity-resolution/org/yaba/elasticsearch-entity-resolution-plugin/1.4.0.0/)
+| 1.5.2                     | [1.5.2.0](http://dl.bintray.com/yann-barraud/elasticsearch-entity-resolution/org/yaba/elasticsearch-entity-resolution-plugin/1.5.2.0/)
+| 1.6.2                     | [1.6.2.0](http://dl.bintray.com/yann-barraud/elasticsearch-entity-resolution/org/yaba/elasticsearch-entity-resolution-plugin/1.6.2.0/)
+| 1.7.1                     | [1.7.1.0](http://dl.bintray.com/yann-barraud/elasticsearch-entity-resolution/org/yaba/elasticsearch-entity-resolution-plugin/1.7.1.0/)
 
 ```
 $ plugin --install entity-resolution --url file://path/to/plugin
