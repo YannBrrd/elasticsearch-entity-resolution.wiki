@@ -113,11 +113,11 @@
 ```
 
 
-### Passing objects as paramsm
+### Passing objects as params
 
 #### Request
 
-```
+```javascript
 {
   "size" : 4,
   "query" : {
