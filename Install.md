@@ -10,3 +10,4 @@
 | 2.0.1                     | [2.0.1](http://dl.bintray.com/yann-barraud/elasticsearch-entity-resolution/org/yaba/elasticsearch-entity-resolution-plugin/2.0.1/)
 | 2.0.1                     | [2.0.1](http://dl.bintray.com/yann-barraud/elasticsearch-entity-resolution/org/yaba/elasticsearch-entity-resolution-plugin/2.0.1/)
 | 2.1.0                     | [2.1.0](http://dl.bintray.com/yann-barraud/elasticsearch-entity-resolution/org/yaba/elasticsearch-entity-resolution-plugin/2.1.0/)
+| 2.1.1                     | [2.1.1](http://dl.bintray.com/yann-barraud/elasticsearch-entity-resolution/org/yaba/elasticsearch-entity-resolution-plugin/2.1.1/)
